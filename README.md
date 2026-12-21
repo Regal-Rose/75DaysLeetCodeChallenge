@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0485-max-consecutive-ones) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1408-string-matching-in-an-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1408-string-matching-in-an-array) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0027-remove-element) |
+| [0283-move-zeroes](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Greedy
 |  |
