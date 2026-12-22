@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1408-string-matching-in-an-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1408-string-matching-in-an-array) |
 | [1929-concatenation-of-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1929-concatenation-of-array) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 ## Depth-First Search
 |  |
 | ------- |
