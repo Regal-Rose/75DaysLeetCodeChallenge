@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0189-rotate-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
