@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 ## Prefix Sum
@@ -120,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -149,4 +153,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
