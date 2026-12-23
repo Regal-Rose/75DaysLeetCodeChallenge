@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 ## Prefix Sum
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -138,4 +141,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0610-triangle-judgement](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0627-swap-sex-of-employees) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
