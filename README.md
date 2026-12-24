@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1148-article-views-i) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 ## Quicksort
 |  |
 | ------- |
