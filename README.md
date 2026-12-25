@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 ## Binary Search
 |  |
 | ------- |
@@ -188,4 +189,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
