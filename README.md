@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2678-number-of-senior-citizens](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/2678-number-of-senior-citizens) |
 | [3110-score-of-a-string](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/3110-score-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
