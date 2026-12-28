@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1148-article-views-i) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1527-patients-with-a-condition](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1527-patients-with-a-condition) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Quicksort
 |  |
