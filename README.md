@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1407-top-travellers](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1407-top-travellers) |
 | [1527-patients-with-a-condition](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1527-patients-with-a-condition) |
+| [1587-bank-account-summary-ii](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1587-bank-account-summary-ii) |
 | [1729-find-followers-count](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1729-find-followers-count) |
 | [1873-calculate-special-bonus](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1873-calculate-special-bonus) |
 | [1965-employees-with-missing-information](https://github.com/Regal-Rose/75DaysLeetCodeChallenge/tree/master/1965-employees-with-missing-information) |
