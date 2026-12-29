@@ -1,21 +1,15 @@
 class Solution {
     public int search(int[] nums, int target) {
-        int n = nums.length, left = 0, right = n-1;
-        int mid = 0;
-        int ans = -1;
-        while(left <= right)
-        {
-            mid = left + (right - left) / 2;
-            if(target == nums[mid])
-            { 
-                ans = mid;
-                break;
+        int l = 0, r = nums.length;
+        while (l < r) {
+            int m = l + (r - l) / 2;
+            if (nums[m] >= target) {
+                r = m;
+            } else {
+                l = m + 1;
             }
-            else if(target < nums[mid])
-                right = mid-1;
-            else
-                left = mid + 1;
         }
-        return ans;
+        return (l < nums.length && nums[l] == target) ? l : -1;
     }
 }
+
